@@ -1,0 +1,6 @@
+{
+  "name": "Future Kids — Jhelum Kids Clothing Store",
+  "description": "Official Android & Web shopping app for Future Kids clothing store in Jhelum, Punjab, Pakistan. Shop premium Eastern festive wear, Western streetwear, and organic newborn essentials with same-day Jhelum delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
